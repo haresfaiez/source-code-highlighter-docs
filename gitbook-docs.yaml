@@ -3,23 +3,11 @@ site:
   title: "@faiezhares/source-code-highlighter Docs"
   structure:
     - type: section
-      key: section-1
-      title: "@faiezhares/source-code-highlighter Docs"
-      path: faiezhares-source-code-highlighter-docs
-      default: true
-      children:
-        - type: space
-          key: space-1
-          title: Documentation
-          path: documentation
-          default: true
-          content:
-            directory: ./documentation
-    - type: section
       key: section-2
       title: "@faiezhares/source-code-highlighter Documentation"
       path: product-docs
       description: ""
+      default: true
       children:
         - type: space
           key: space-2

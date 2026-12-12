@@ -17,12 +17,13 @@ site:
             directory: ./documentation
     - type: section
       key: section-2
-      title: Product Docs
+      title: "@faiezhares/source-code-highlighter Documentation"
       path: product-docs
+      description: ""
       children:
         - type: space
           key: space-2
-          title: Product Docs
+          title: "@faiezhares/source-code-highlighter Documentation"
           path: product-docs
           default: true
           draft: true
